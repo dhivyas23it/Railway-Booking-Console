@@ -1,0 +1,10 @@
+*.class
+*.log
+
+bin/
+out/
+
+.idea/
+.vscode/
+
+lib/*.jar
